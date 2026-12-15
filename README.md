@@ -7,7 +7,7 @@ L'application charge le Pipeline complet (préparation + gradient boosting) sauv
 (section 15, fichier `modele_fraude.joblib`) et estime la probabilité qu'une transaction TRANSFER ou CASH_OUT
 soit une fraude. Elle ne réentraîne rien.
 
-**Application en ligne :** LIEN_STREAMLIT
+**Application en ligne :** https://fraude-mobile-money-uasz.streamlit.app
 
 ## Contenu du dossier
 
